@@ -1,4 +1,4 @@
-class_name EntityDefinition
+class_name CharacterSheet
 extends Resource
 
 

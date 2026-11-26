@@ -1,5 +1,8 @@
+class_name EntityInstance
 extends Node
 
+var CurrentHealth: int
+var EntityDef: EntityDefinition
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

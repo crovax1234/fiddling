@@ -11,6 +11,9 @@ Dark,
 Psionic,
 Force,
 True}
+enum CoreStatTypes{
+	
+}
 enum ResourceTypes{Mana,
 Ammo,
 Luck
